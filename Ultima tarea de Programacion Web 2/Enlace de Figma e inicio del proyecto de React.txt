@@ -1,0 +1,8 @@
+Figma
+https://www.figma.com/design/xsUq7qzlbDA1mn3jFWBGQV/Mi-album-del-mundial-2026?node-id=11-6518&t=8Z3pRit6Lt4UVo96-1
+React 
+# 1. Instalar dependencias
+cd mi-album-mundial-2026
+npm install react-router-dom bootstrap react-icons
+# 2. Ejecutar el proyecto
+npm start
