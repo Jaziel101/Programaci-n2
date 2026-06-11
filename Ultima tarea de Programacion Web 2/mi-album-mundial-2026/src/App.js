@@ -6,6 +6,7 @@ import './App.css';
 import Inicio from './pages/Inicio';
 import MiColeccion from './pages/MiColeccion';
 import Equipos from './pages/Equipos';
+//import { fetchFiguritas, updateFigurita, addFavorita } from './services/figuritasService';
 
 function App() {
   return (
